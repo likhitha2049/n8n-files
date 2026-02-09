@@ -1,0 +1,68 @@
+{
+  "name": "simple email test",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "234d42f2-321c-4522-ad0e-a7b385a9ccb1",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "fromEmail": "mlikhithareddy191102@gmail.com",
+        "toEmail": "mlikhithareddy191102@gmail.com",
+        "subject": "Sample n8n",
+        "emailFormat": "text",
+        "text": "Hii !!! This is from n8n.",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        208,
+        0
+      ],
+      "id": "1e1bac61-7517-4872-b155-8d5b8098f598",
+      "name": "Send an Email",
+      "webhookId": "a4837b29-af79-44eb-baaf-7b0583095154",
+      "credentials": {
+        "smtp": {
+          "id": "TUCQtIPgZ2SbsoPE",
+          "name": "SMTP account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Send an Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "8d1c3289-ddb2-4da6-ace5-17fe0adbebd5",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "7923ec2ea3cbc4878bec88a28d2b2a4edd56bec3c4ee802294e42c93532d2015"
+  },
+  "id": "hPKRDAiURul3LeKumj_7A",
+  "tags": []
+}
